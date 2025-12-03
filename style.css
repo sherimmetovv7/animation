@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(1, 0, 88);
+}
+
+div{
+    background-color: rgb(255, 0, 0);
+    width: 250px;
+    height: 300px;
+    color: red;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    margin-left: 600px;
+    margin-top: 200px;
+    overflow: hidden;
+    position: relative;
+    
+}
+
+div::after{
+    content: "";
+    width: 250px;
+    height: 600px;
+    background: #ff00bf;
+background: linear-gradient(90deg, rgba(255, 0, 191, 1) 0%, rgba(182, 199, 87, 1) 50%, rgba(83, 237, 96, 1) 100%);
+    position: absolute;
+    animation: animatsiya infinite linear 2s;
+}
+
+div::before{
+    content: "";
+    width: 250px;
+    height: 300px;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    animation-delay: 1s;
+    z-index: 1;
+}
+
+@keyframes animatsiya{
+    0%{
+        rotate: 0deg;
+    }
+   
+    100%{
+        rotate: -360deg;
+    }
+}
+
+h2{
+    color: white;
+    margin-top: -180px;
+    margin-left: 670px;
+    position: absolute;
+    z-index: 2;
+}
